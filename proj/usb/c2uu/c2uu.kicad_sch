@@ -3669,7 +3669,7 @@
 	)
 	(global_label "UART_OUT"
 		(shape output)
-		(at 127 67.31 90)
+		(at 138.43 67.31 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3679,7 +3679,7 @@
 		)
 		(uuid "7344d02d-8ddd-48a1-b253-8367ac4635d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 127 55.0719 90)
+			(at 138.43 55.0719 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3837,7 +3837,7 @@
 	)
 	(global_label "UART_IN"
 		(shape output)
-		(at 132.08 67.31 90)
+		(at 143.51 67.31 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3847,7 +3847,7 @@
 		)
 		(uuid "e74f6ca9-17af-401d-b320-85ef638fb8bc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 56.7652 90)
+			(at 143.51 56.7652 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,7 +4041,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 77.47 0)
+		(at 140.97 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4052,7 +4052,7 @@
 		(fields_autoplaced yes)
 		(uuid "0d1fbf4e-d9ba-4e44-abdf-3c2337bd56a2")
 		(property "Reference" "#PWR017"
-			(at 129.54 83.82 0)
+			(at 140.97 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4063,7 +4063,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 82.55 0)
+			(at 140.97 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4073,7 +4073,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 77.47 0)
+			(at 140.97 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4084,7 +4084,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 77.47 0)
+			(at 140.97 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4095,7 +4095,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 77.47 0)
+			(at 140.97 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5314,22 +5314,22 @@
 			)
 		)
 		(pin "2"
-			(uuid "5e50ea6e-0757-44a1-a79f-133986cc06ea")
+			(uuid "5e50ea6e-0757-44a1-a79f-133986cc06eb")
 		)
 		(pin "5"
-			(uuid "418ef9ab-9f27-4aaf-a7a3-33bc31eafebc")
+			(uuid "418ef9ab-9f27-4aaf-a7a3-33bc31eafebd")
 		)
 		(pin "3"
-			(uuid "9bb933af-fd33-426a-94b7-c8846794a594")
+			(uuid "9bb933af-fd33-426a-94b7-c8846794a595")
 		)
 		(pin "1"
-			(uuid "3795dc27-c3ae-47a5-afd7-4a483f7567b6")
+			(uuid "3795dc27-c3ae-47a5-afd7-4a483f7567b7")
 		)
 		(pin "4"
-			(uuid "e9670f57-529a-4e12-95b3-7ad400c74348")
+			(uuid "e9670f57-529a-4e12-95b3-7ad400c74349")
 		)
 		(pin "6"
-			(uuid "a52b40fa-67c3-4fe7-a946-5353e39510f8")
+			(uuid "a52b40fa-67c3-4fe7-a946-5353e39510f9")
 		)
 		(instances
 			(project "c2uu"
@@ -6130,7 +6130,8 @@
 	)
 	(symbol
 		(lib_id "Library:BZB784-Cxx")
-		(at 129.54 72.39 0)
+		(at 140.97 72.39 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6138,10 +6139,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "da4e4455-8c21-4ee7-a40e-2120dd51d469")
 		(property "Reference" "D2"
-			(at 134.62 71.2469 0)
+			(at 135.89 71.2469 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6152,7 +6152,7 @@
 			)
 		)
 		(property "Value" "BZB784-Cxx"
-			(at 134.62 73.7869 0)
+			(at 135.89 73.7869 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6163,7 +6163,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 127 67.31 0)
+			(at 143.51 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6174,7 +6174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 67.31 0)
+			(at 143.51 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6185,7 +6185,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 67.31 0)
+			(at 143.51 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
