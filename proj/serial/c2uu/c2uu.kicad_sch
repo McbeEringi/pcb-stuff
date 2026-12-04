@@ -3270,6 +3270,12 @@
 		)
 	)
 	(junction
+		(at 127 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30e04713-404f-4649-8120-9cfefcb404bb")
+	)
+	(junction
 		(at 67.31 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3765,7 +3771,7 @@
 	)
 	(global_label "UPDI"
 		(shape bidirectional)
-		(at 127 36.83 0)
+		(at 132.08 36.83 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3773,9 +3779,9 @@
 			)
 			(justify left)
 		)
-		(uuid "c57c0a95-9f37-479f-8706-7859a06d06e2")
+		(uuid "b1460bb8-ab45-40d5-bde6-a6f2fe8d70e4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.5718 36.83 0)
+			(at 140.6518 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4361,6 +4367,86 @@
 			(project "c2uu"
 				(path "/d3733c62-025e-4716-b3b3-b24ea6d1c355"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 129.54 36.83 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19f9effe-9523-43ba-9105-18161233783c")
+		(property "Reference" "R8"
+			(at 129.54 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 129.54 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 129.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 129.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aefc3fdb-33fe-4249-a0a0-989f555a65b7")
+		)
+		(pin "2"
+			(uuid "8df5e515-be1f-4f46-ac03-1b3959185b72")
+		)
+		(instances
+			(project "c2uu"
+				(path "/d3733c62-025e-4716-b3b3-b24ea6d1c355"
+					(reference "R8")
 					(unit 1)
 				)
 			)
